@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/png" href="image/Digital-Ascension-Group-Site-Logo.png">
+    <title>FAQ | Digital Ascension Group</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .faq-section { padding: 60px 0 80px; }
+        .faq-layout { display: flex; gap: 40px; align-items: flex-start; }
+        .faq-sidebar { flex: 0 0 280px; position: sticky; top: 100px; }
+        .faq-main { flex: 1; }
+        .faq-category-title { font-size: 1.5em; font-weight: 700; color: #1a3a6b; margin: 40px 0 20px; padding-bottom: 10px; border-bottom: 2px solid #e2e8f0; }
+        .faq-category-title:first-child { margin-top: 0; }
+        .faq-item { border: 1px solid #e8ecf1; border-radius: 10px; margin-bottom: 12px; overflow: hidden; transition: box-shadow 0.3s; }
+        .faq-item:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+        .faq-question { display: flex; justify-content: space-between; align-items: center; padding: 18px 22px; cursor: pointer; background: white; font-weight: 500; font-size: 0.95em; color: var(--text-main); gap: 15px; }
+        .faq-question i { color: #1a3a6b; font-size: 0.85em; flex-shrink: 0; transition: transform 0.3s; }
+        .faq-item.active .faq-question i { transform: rotate(45deg); }
+        .faq-answer { padding: 0 22px; max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s ease; }
+        .faq-item.active .faq-answer { max-height: 500px; padding: 0 22px 20px; }
+        .faq-answer p { color: var(--text-light); line-height: 1.7; font-size: 0.92em; }
+        .faq-page-title { text-align: center; font-size: 2em; font-weight: 700; color: var(--text-main); margin-bottom: 10px; }
+        @media (max-width: 768px) {
+            .faq-layout { flex-direction: column; }
+            .faq-sidebar { flex: none; width: 100%; position: static; }
+            .faq-page-title { font-size: 1.5em; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Topbar -->
+    <div class="topbar">
+        <div class="topbar-right">
+            <span class="schedule-call"><i class="fa-solid fa-mobile-screen"></i> Schedule a Call</span>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><img src="image/Digital-Ascension-Group-Site-Logo.png" alt="Digital Ascension Group"></a>
+            </div>
+            <div class="header-divider"></div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="who-we-serve.html">Who We Serve</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="get-consultation.html">Get a Consultation</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div class="nav-button">
+                <a href="contact.html" class="btn btn-dark btn-icon"><i class="fa-regular fa-envelope"></i> Contact Us</a>
+            </div>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- FAQ Content -->
+    <section class="faq-section">
+        <div class="container">
+            <h1 class="faq-page-title">Frequently Asked Questions</h1>
+
+            <div class="faq-layout">
+                <!-- Sidebar -->
+                <aside class="faq-sidebar">
+                    <aside class="blog-sidebar">
+                        <div class="sidebar-block">
+                            <h4>Search</h4>
+                            <div class="sidebar-search">
+                                <input type="text" placeholder="Search for something...">
+                                <button><i class="fa-solid fa-search"></i></button>
+                            </div>
+                        </div>
+                        <div class="sidebar-block">
+                            <h4>Get Started</h4>
+                            <div style="border-radius: 12px; overflow: hidden; margin-bottom: 20px;">
+                                <img src="image/Digital-Ascension-Group-Mountain.jpg" alt="Get Started" style="width: 100%; height: 120px; object-fit: cover;">
+                                <div style="background: #1a1a2e; color: white; padding: 20px;">
+                                    <p style="font-size: 0.8em; opacity: 0.6; margin-bottom: 5px;">Start Now</p>
+                                    <h4 style="font-size: 1em; margin-bottom: 10px; font-weight: 600;">Ready to take the next step?</h4>
+                                    <a href="get-consultation.html" style="color: white; font-size: 0.85em; text-decoration: underline;">Book a Call →</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sidebar-block">
+                            <h4>Recent Posts</h4>
+                            <ul class="sidebar-posts">
+                                <li><a href="blog-wills-trusts-digital-assets.html">Will Contests and Digital Assets: Protecting Your Crypto Inheritance</a></li>
+                                <li><a href="blog-family-office-investment-policy.html">How to Create a Family Office Investment Policy</a></li>
+                                <li><a href="blog-probate-letters-testamentary.html">How Crypto Holders Should Navigate Probate and Letters Testamentary</a></li>
+                            </ul>
+                        </div>
+                        <div class="sidebar-block">
+                            <h4>Social Links</h4>
+                            <div style="display: flex; gap: 12px;">
+                                <a href="#" style="width: 38px; height: 38px; border-radius: 50%; background: #f0f2f5; display: flex; align-items: center; justify-content: center; color: var(--text-main);"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="#" style="width: 38px; height: 38px; border-radius: 50%; background: #f0f2f5; display: flex; align-items: center; justify-content: center; color: var(--text-main);"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="#" style="width: 38px; height: 38px; border-radius: 50%; background: #f0f2f5; display: flex; align-items: center; justify-content: center; color: var(--text-main);"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </aside>
+                </aside>
+
+                <!-- FAQ Main -->
+                <div class="faq-main">
+                    <!-- Digital Family Office FAQ -->
+                    <h2 class="faq-category-title">Digital Family Office FAQ</h2>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>Who can benefit from Digital Ascension Group's services?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>Our services are designed for high-net-worth individuals and families who hold significant digital asset portfolios. Whether you're an early crypto adopter, a tech entrepreneur, or a family office looking to integrate digital assets into your existing wealth structure, our team provides tailored solutions to meet your unique needs.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>How can I be proactive if I believe a Digital Asset Liquidity Event will happen to me in the future?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>We recommend scheduling a consultation as early as possible. Our team can help you establish the proper entity structures, custody solutions, and estate planning frameworks before a liquidity event occurs. Proactive planning allows you to minimize tax exposure, protect assets, and ensure a smooth transition when gains are realized.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>What Separates Digital Ascension Group from other options?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>Unlike traditional family offices, we specialize exclusively in the intersection of digital assets and traditional wealth management. Our team understands blockchain technology, DeFi protocols, and crypto custody at a technical level, while also bringing decades of experience in traditional financial planning, entity formation, and estate structuring.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>What should a Digital Family Office include?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>A comprehensive digital family office should include: secure digital asset custody, portfolio management across both traditional and digital assets, entity structuring (LLCs, trusts), tax planning and optimization, estate and succession planning, lifestyle concierge services, and ongoing advisory relationships with specialized professionals.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>Why should I build a Digital Family Office?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>As digital assets grow in value and complexity, managing them alongside traditional wealth requires specialized expertise. A digital family office ensures your entire financial picture—crypto holdings, real estate, investments, business interests—is coordinated under a single strategic framework designed for protection, growth, and generational transfer.</p></div>
+                    </div>
+
+                    <!-- Digital Asset Holding Company FAQs -->
+                    <h2 class="faq-category-title">Digital Asset Holding Company FAQs</h2>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>What are the benefits of transferring Digital Assets to a LLC before price appreciation?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>Transferring digital assets into an LLC before significant price appreciation allows you to potentially benefit from asset protection, streamlined estate planning, and more favorable tax treatment. The LLC structure can provide a legal layer of separation between your personal holdings and your digital assets, while also facilitating cleaner transfers to heirs or trusts.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>Is it my understanding that transferring the crypto into the LLC triggers a taxable event? Is that correct?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>Generally, transferring assets to a single-member LLC that is treated as a disregarded entity for tax purposes does not trigger a taxable event. However, multi-member LLCs and specific state regulations may create different tax implications. We strongly recommend consulting with a qualified tax professional to evaluate your specific situation before making any transfers.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>I am contemplating forming an LLC for my crypto. Do I need a specific dollar amount to begin this process?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>There is no minimum dollar amount required to form an LLC for your crypto holdings. However, the costs of formation, registered agent services, and ongoing compliance should be weighed against the benefits. Generally, individuals with portfolios of $50,000 or more in digital assets find that the protection and structural benefits justify the investment in proper entity formation.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>Why it is better to transfer my digital assets to my LLC than personally holding the assets without an LLC?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>An LLC provides several key advantages: liability protection separating personal assets from digital holdings, potential tax benefits through proper structuring, easier estate planning and wealth transfer, enhanced privacy in some jurisdictions, and a professional framework for managing multiple wallets, exchanges, and DeFi positions.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>How do I get a Letter of Good Standing?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>A Letter (or Certificate) of Good Standing is obtained from the Secretary of State's office in the state where your LLC is registered. It confirms your entity is properly filed and current on all required filings and fees. Most states offer online ordering through their Secretary of State website, with processing times typically ranging from same-day to two weeks.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>What is the Articles of Incorporation, haven't seen anything called that?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>Articles of Incorporation are the formation documents filed with the state to create a corporation. For LLCs, the equivalent document is called "Articles of Organization." The terminology can vary by state—some states use "Certificate of Formation" or "Certificate of Organization." All serve the same fundamental purpose of legally establishing your entity with the state.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>Once I complete my Operating Agreement and get it notarized, who will need it outside of myself and my brokerage?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>Your Operating Agreement may be requested by banks when opening business accounts, exchanges and custodians for institutional accounts, attorneys during legal proceedings, tax professionals for annual filings, potential investors or partners during due diligence, and insurance companies when obtaining business policies. Keep multiple certified copies in secure locations.</p></div>
+                    </div>
+
+                    <!-- Digital Asset Custody FAQs -->
+                    <h2 class="faq-category-title">Digital Asset Custody FAQs</h2>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>What are the risks without crypto custody?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>Without proper custody solutions, your digital assets face risks including loss of private keys (which means permanent loss of assets), exchange hacks and failures, phishing attacks, SIM swap fraud, physical theft, and lack of insurance coverage. Self-custody without proper security protocols has led to billions in lost crypto assets globally.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>Is crypto custody only for institutions?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>No. While institutional-grade custody originated in the financial services industry, these solutions are now available to individual investors and families. Digital Ascension Group provides custody solutions tailored for high-net-worth individuals who want institutional-level security without the complexity typically associated with enterprise custody platforms.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>What is digital asset custody?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>Digital asset custody refers to the secure storage and management of private keys that control access to digital assets on the blockchain. It encompasses the technology, processes, and governance frameworks used to safeguard cryptocurrencies and other blockchain-based assets from theft, loss, or unauthorized access.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>How do I access my crypto in custody?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>With institutional custody, you access your assets through a secure client portal with multi-factor authentication. Depending on the custody arrangement, transactions may require multi-signature approval, biometric verification, or time-delayed releases as additional security measures. Your dedicated advisor can facilitate access and transactions on your behalf when needed.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>Why is crypto custody important?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>Crypto custody is critical because digital assets operate on a "not your keys, not your coins" principle. Without proper custody, there is no recourse for lost or stolen assets. Professional custody solutions provide insurance coverage, regulatory compliance, multi-signature security, disaster recovery, and the peace of mind that comes with enterprise-grade protection.</p></div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question"><span>Where is the safest place to store crypto?</span><i class="fa-solid fa-plus"></i></div>
+                        <div class="faq-answer"><p>The safest approach combines cold storage (offline hardware wallets or air-gapped computers) with institutional custody solutions that offer multi-signature authorization, geographic distribution of key material, insurance coverage, and SOC 2 audited security practices. For significant holdings, a hybrid approach using personal hardware wallets for small amounts and institutional custody for the majority of assets is recommended.</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pre Footer action cards -->
+    <section class="pre-footer">
+        <div class="container">
+            <div class="action-cards">
+                <a href="contact.html" class="action-card" style="background-image: url('image/footer-button-background1.jpg')">
+                    <div class="overlay"></div>
+                    <span class="text">Get in touch with us</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="services.html" class="action-card" style="background-image: url('image/footer-button-background2-600x259.jpg')">
+                    <div class="overlay"></div>
+                    <span class="text">Our services</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="about.html" class="action-card" style="background-image: url('image/footer-button-background3.jpg')">
+                    <div class="overlay"></div>
+                    <span class="text">Our Team</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col brand-col">
+                    <a href="index.html"><img src="image/Digital-Ascension-Group-Site-Logo.png" alt="Digital Ascension Group" class="footer-logo"></a>
+                    <p class="tagline">Innovative Family Office Solutions</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-square"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col links-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#"><i class="fa-regular fa-file"></i> Privacy Policy</a></li>
+                        <li><a href="#"><i class="fa-solid fa-database"></i> Knowledge Base</a></li>
+                        <li><a href="#"><i class="fa-solid fa-shield"></i> Digital Security Partners</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col info-col">
+                    <h4>Company Information</h4>
+                    <ul>
+                        <li><i class="fa-regular fa-clock"></i> Available on Appointment</li>
+                        <li><i class="fa-solid fa-location-dot"></i> Dallas, TX</li>
+                        <li><i class="fa-regular fa-envelope"></i> info@digitalascenssiongroups.online</li>
+                        <li><i class="fa-solid fa-phone"></i> Contact Us: +1 (605) 231-1388</li>
+                    </ul>
+                    <div class="footer-buttons">
+                        <a href="contact.html" class="btn btn-outline-small">Contact</a>
+                        <a href="faq.html" class="btn btn-outline-small">FAQ</a>
+                        <a href="get-consultation.html" class="btn btn-dark-small">Book a Consultation</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-disclaimer">
+                <p>Digital Ascension Group and affiliates provides integrated family office services. Content is for informational purposes only.</p>
+                <p>Important limitations and disclosures apply.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>Digital Ascension Group © All rights reserved.</p>
+            </div>
+            <a href="#" class="back-to-top"><i class="fa-solid fa-chevron-up"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const mainNav = document.querySelector('.main-nav');
+        hamburger.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+            hamburger.innerHTML = mainNav.classList.contains('active')
+                ? '<i class="fa-solid fa-xmark"></i>'
+                : '<i class="fa-solid fa-bars"></i>';
+        });
+
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(q => {
+            q.addEventListener('click', () => {
+                const item = q.parentElement;
+                const wasActive = item.classList.contains('active');
+                // Close all in same category
+                item.parentElement.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                if (!wasActive) item.classList.add('active');
+            });
+        });
+    </script>
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/69dd6f4d6b02011c36181444/1jm4flicq';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+    </script>
+    <!--End of Tawk.to Script-->
+</body>
+</html>
