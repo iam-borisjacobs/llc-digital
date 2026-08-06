@@ -31,6 +31,7 @@ Route::get('/digital-asset-custody', function () { return view('pages.digital-as
 Route::get('/family-office-concierge', function () { return view('pages.family-office-concierge'); })->name('family-office-concierge');
 Route::get('/wealth-management', function () { return view('pages.wealth-management'); })->name('wealth-management');
 Route::get('/contact', function () { return view('pages.contact'); })->name('contact');
+Route::post('/contact', [\App\Http\Controllers\ContactController::class, 'store'])->name('contact.store');
 Route::get('/get-consultation', function () { return view('pages.get-consultation'); })->name('get-consultation');
 Route::get('/consultation-jake-claver', function () { return view('pages.consultation-jake-claver'); })->name('consultation-jake-claver');
 Route::get('/digital-asset-llc-formation', function () { return view('pages.digital-asset-llc-formation'); })->name('digital-asset-llc-formation');

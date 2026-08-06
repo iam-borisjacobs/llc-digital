@@ -55,12 +55,22 @@
                 <h2 class="text-[28px] font-serif font-bold text-[#202736] mb-2">Send us a message</h2>
                 <p class="text-[14px] text-gray-500 font-medium mb-8">Contact us via email using this form.</p>
 
-                <form action="https://formsubmit.co/info@digitalascenssiongroups.online" method="POST" class="space-y-6">
-                    <input type="hidden" name="_subject" value="New Contact Form Submission - Digital Ascension Group">
-                    <input type="hidden" name="_captcha" value="true">
-                    <input type="hidden" name="_template" value="table">
-                    <input type="text" name="_honey" style="display:none">
-                    <input type="hidden" name="_next" value="">
+                @if(session('success'))
+                    <div class="mb-4 p-4 rounded-lg bg-green-50 text-green-700 text-sm font-medium border border-green-200">
+                        {{ session('success') }}
+                    </div>
+                @endif
+                @if($errors->any())
+                    <div class="mb-4 p-4 rounded-lg bg-red-50 text-red-700 text-sm font-medium border border-red-200">
+                        <ul class="list-disc pl-5">
+                            @foreach($errors->all() as $error)
+                                <li>{{ $error }}</li>
+                            @endforeach
+                        </ul>
+                    </div>
+                @endif
+                <form action="{{ route('contact.store') }}" method="POST" class="space-y-6">
+                    @csrf
 
                     <!-- Inquiry Type -->
                     <div>
